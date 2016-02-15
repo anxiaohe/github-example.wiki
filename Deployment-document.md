@@ -1,0 +1,3 @@
+Deployability 
+Avialability 
+Scalability
